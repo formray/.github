@@ -10,6 +10,8 @@ We're a technology company building open-source tools that respect privacy, work
 
 Formray was born from a simple belief: good technology should be shared, and great technology should last. We create software that adapts to your infrastructure — private by design, flexible by default.
 
+Incubated inside [Skeldon](https://skeldon.com), Formray takes technologies refined in enterprise environments and makes them open-source, accessible to everyone.
+
 The name comes from **Form + Ray** — light taking shape. It's about the creative process: starting with an idea and giving it form. That's what we do.
 
 ---
